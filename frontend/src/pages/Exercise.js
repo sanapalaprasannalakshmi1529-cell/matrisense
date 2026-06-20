@@ -305,15 +305,15 @@ const Exercise = () => {
                   Exercise Resources
                 </h4>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-3 text-sm">
-                  <a href="#" className="text-blue-600 hover:underline flex items-center">
+                  <button type="button" className="text-blue-600 hover:underline flex items-center">
                     <span className="mr-1">🎥</span> Video Demonstrations
-                  </a>
-                  <a href="#" className="text-blue-600 hover:underline flex items-center">
+                  </button>
+                  <button type="button" className="text-blue-600 hover:underline flex items-center">
                     <span className="mr-1">📅</span> Weekly Planner
-                  </a>
-                  <a href="#" className="text-blue-600 hover:underline flex items-center">
+                  </button>
+                  <button type="button" className="text-blue-600 hover:underline flex items-center">
                     <span className="mr-1">🏥</span> Consult Physiotherapist
-                  </a>
+                  </button>
                 </div>
               </div>
             </div>

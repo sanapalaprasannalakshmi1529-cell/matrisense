@@ -182,19 +182,19 @@ const Food = () => {
                 <h4 className="font-medium text-blue-800 mb-2">Additional Resources</h4>
                 <ul className="space-y-2 text-sm text-blue-600">
                   <li>
-                    <a href="#" className="hover:underline flex items-center">
+                    <button type="button" className="hover:underline flex items-center">
                       <span className="mr-1">📚</span> Pregnancy Nutrition Handbook
-                    </a>
+                    </button>
                   </li>
                   <li>
-                    <a href="#" className="hover:underline flex items-center">
+                    <button type="button" className="hover:underline flex items-center">
                       <span className="mr-1">🍎</span> Sample Meal Plans
-                    </a>
+                    </button>
                   </li>
                   <li>
-                    <a href="#" className="hover:underline flex items-center">
+                    <button type="button" className="hover:underline flex items-center">
                       <span className="mr-1">👩‍⚕️</span> Consult Nutritionist
-                    </a>
+                    </button>
                   </li>
                 </ul>
               </div>
